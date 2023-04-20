@@ -1,0 +1,1 @@
+[Documento Arquitectura](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/bb73c2607cd5af0131146c9832e6264a7fbd0401/Proyecto%201%20entrega%201%20-%20Arquitectura,%20conclusiones%20y%20consideraciones.pdf)
