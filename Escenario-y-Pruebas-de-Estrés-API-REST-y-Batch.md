@@ -1,0 +1,1 @@
+[Escenario y Pruebas de Estrés API REST y Batch](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/release/Escenario%20y%20Pruebas%20de%20Estr%C3%A9s%20API%20REST%20y%20Batch.pdf)
