@@ -1,6 +1,6 @@
 Welcome to the MISW4204_IngSoft_enlanube wiki!
 
-Integrantes:
+Integrantes grupo 8:
 * Sergio Riveros
 * Carlos Tovar
 * Helena Patarroyo
