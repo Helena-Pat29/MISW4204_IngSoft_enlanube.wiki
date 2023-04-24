@@ -72,11 +72,24 @@ Por último, se debe crear el contenedor dentro de la instancia a partir de la i
 Para la instancia `worker`
 
 ```
-docker run -d --name celery   --env POSTGRES_USER=postgres   --env POSTGRES_PASSWORD=admin   --env POSTGRES_HOST=34.72.46.43   --env REDIS_URL=redis://10.128.0.3:6379/0   -v /nfs/uploaded-files:/nfs/uploaded-files   -v /nfs/processed-files:/nfs/processed-files   [gcr.io/cloud-uniandes-8/celery:amd64-latest](http://gcr.io/cloud-uniandes-8/celery:amd64-latest)   sh -c “python /usr/local/bin/wait_for_db.py && celery -A celery_worker.celery worker --loglevel=info”
+docker run -d --name celery --env POSTGRES_USER=postgres --env POSTGRES_PASSWORD=admin --env POSTGRES_HOST=34.72.46.43 --env REDIS_URL=redis://10.128.0.3:6379/0 -v /nfs/uploaded-files:/nfs/uploaded-files -v /nfs/processed-files:/nfs/processed-files gcr.io/cloud-uniandes-8/celery:amd64-latest sh -c “python /usr/local/bin/wait_for_db.py && celery -A celery_worker.celery worker --loglevel=info”
 ```
 
 Para la instancia `webserver`
 
 ```
-docker run -d --name web   -p 8000:8000   --env POSTGRES_USER=postgres   --env POSTGRES_PASSWORD=admin   --env POSTGRES_DB=sistema_conversion   --env POSTGRES_HOST=34.29.148.57   --env REDIS_URL=redis://10.128.0.3/0   -v /nfs/uploaded-files:/nfs/uploaded-files   -v /nfs/processed-files:/nfs/processed-files   [gcr.io/cloud-uniandes-8/web:amd64-latest](http://gcr.io/cloud-uniandes-8/web:amd64-latest)   sh -c “python /usr/local/bin/wait_for_db.py && gunicorn --bind 0.0.0.0:8000 app:app”
+docker run -d --name web -p 8000:8000 --env POSTGRES_USER=postgres --env POSTGRES_PASSWORD=admin --env POSTGRES_DB=sistema_conversion --env POSTGRES_HOST=34.29.148.57 --env REDIS_URL=redis://10.128.0.3/0 -v /nfs/uploaded-files:/nfs/uploaded-files -v /nfs/processed-files:/nfs/processed-files gcr.io/cloud-uniandes-8/web:amd64-latest sh -c “python /usr/local/bin/wait_for_db.py && gunicorn --bind 0.0.0.0:8000 app:app”
+```
+
+Es posible que el contenedor de web presente problemas porque no encuentra la instancia de la base de datos, esto puede ocurrir por una condición de carrera entre ambas instancias. Si esto llega ocurrir, es necesario detener el contenedor de la instancia `webserver` de la siguiente forma:
+
+```
+docker stop web
+docker remove web
+```
+
+Una vez ejecutado el comando se puede volver a subir el contenedor
+
+```
+docker run -d --name web -p 8000:8000 --env POSTGRES_USER=postgres --env POSTGRES_PASSWORD=admin --env POSTGRES_DB=sistema_conversion --env POSTGRES_HOST=34.29.148.57 --env REDIS_URL=redis://10.128.0.3/0 -v /nfs/uploaded-files:/nfs/uploaded-files -v /nfs/processed-files:/nfs/processed-files gcr.io/cloud-uniandes-8/web:amd64-latest sh -c “python /usr/local/bin/wait_for_db.py && gunicorn --bind 0.0.0.0:8000 app:app”
 ```
