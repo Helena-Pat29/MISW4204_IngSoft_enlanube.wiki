@@ -4,3 +4,8 @@
 * [Coleccion Postman](Coleccion-Postman)
 * [Documento Arquitectura](Documento-Arquitectura)
 * [Escenario y Pruebas de Estrés API REST y Batch](Escenario-y-Pruebas-de-Estrés-API-REST-y-Batch)
+## Segunda Entrega - Despliegue básico en la Nube
+* [Documento Arquitectura y Consideraciones de la Aplicación]()
+* [Instrucciones para la ejecución de la aplicación]()
+* [Plan de Pruebas]()
+* [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones]()
