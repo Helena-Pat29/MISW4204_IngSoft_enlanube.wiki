@@ -8,4 +8,4 @@
 * [Documento Arquitectura y Consideraciones de la Aplicación]()
 * [Instrucciones para la ejecución de la aplicación](Instrucciones-para-la-ejecucion-de-la-aplicacion)
 * [Plan de Pruebas]()
-* [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones]()
+* [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/2b1af8ded49e69d84ad9f9be7180eb2bd2f192ed/Resultados%20Testing/DocumentosPruebas_Entrega2/Pruebas%20de%20estr%C3%A9s,%20an%C3%A1lisis%20de%20resultados%20y%20conclusiones.pdf)
