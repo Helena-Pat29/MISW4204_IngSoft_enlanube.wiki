@@ -13,6 +13,5 @@
 * [Video sustentanción](Video-sustentación-semana-3)
 ## Tercera Entrega - Despliegue en Nube (Auto-Scaling)
 * [Documento Arquitectura y Consideraciones de la Aplicación](Arquitectura-y-consideraciones-2)
-* [Documento Arquitectura y Consideraciones de la Aplicación Auto scaling Load Balancer](* [Documento-Arquitectura-y-Consideraciones-de-la Aplicación-(Auto-scaling-Load-Balancer)])
+* [Documento Arquitectura y Consideraciones de la Aplicación Auto scaling Load Balancer](Documento-Arquitectura-y-Consideraciones-de-la Aplicación-(Auto-scaling-Load-Balancer))
 
-Instrucciones para la ejecución de la aplicación (Auto scaling Load Balancer)
