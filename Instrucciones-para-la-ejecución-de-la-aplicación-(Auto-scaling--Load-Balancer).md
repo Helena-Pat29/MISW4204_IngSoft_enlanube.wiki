@@ -1,0 +1,1 @@
+Instrucciones para la ejecución de la aplicación (Auto-scaling +Load Balancer)
