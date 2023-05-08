@@ -7,7 +7,7 @@ docker run -d --name celery --env POSTGRES_USER=postgres --env POSTGRES_PASSWORD
 
 ```
 
-La configuración de GCP para el instance grupo no permite detenerlo por lo que en operación normal al menos una VM del instance group está encendida. Nota: Para efectos de ahorro de costos vamos a desactivar el Auto-scaling y se pone 0 como número de VMs para conservar la configuración del grupo sin tener máquinas encendidas y ahorrar créditos)
+La configuración de GCP para el instance gruop no permite detenerlo por lo que en operación normal al menos una VM del instance group está encendida. Nota: Para efectos de ahorro de costos vamos a desactivar el Auto-scaling y se pone 0 como número de VMs para conservar la configuración del grupo sin tener máquinas encendidas y ahorrar créditos)
 
 La comunicación con la aplicación se realiza a través del IP Externo del Load Balancing 35.201.67.148 a través del puerto 80.
 
