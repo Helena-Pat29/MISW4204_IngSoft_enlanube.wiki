@@ -16,3 +16,4 @@
 * [Instrucciones para la ejecución de la aplicación Auto scaling  & Load Balancer](Instrucciones-para-la-ejecución-de-la-aplicación-Auto-scaling-&-Load-Balancer)
 * [Politicas de Auto-scaling y balanceador de carga](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/e699933a39c909c7a8b2c319efac87606c7518e9/Resultados%20Testing/ResultadosTestingWeek5/Pol%C3%ADticas%20de%20Autoscaling%20y%20Balanceador%20de%20Carga.pdf)
 * [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/files/11416511/analisis.de.capacidad_ejecucion.de.las.pruebas.de.estres.analisis.de.resultados.y.conclusiones.pdf)
+* [Video sustentanción](Video-sustentación-semana-5)
