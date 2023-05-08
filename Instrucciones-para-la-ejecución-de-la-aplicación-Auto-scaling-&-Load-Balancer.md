@@ -1,6 +1,6 @@
 La inicialización del worker esta automatiza en el instance template utilizado para la creación del grupo de instancias. 
 
-Para validar el estado del worker, se ingresa a través del SSH y se corre el comando "docker ps -a". En caso de ser requerido, se puede correr la imagen del worker utilizando el siguiente comando:
+Para validar el estado del worker, se ingresa a través del SSH y se corre el comando "docker ps -a". En caso que el contenedor no esté corriendo, se puede correr la imagen del worker utilizando el siguiente comando:
 
 ```
 docker run -d --name celery --env POSTGRES_USER=postgres --env POSTGRES_PASSWORD=admin --env POSTGRES_HOST=34.29.148.57 --env POSTGRES_DB=sistema_conversion --env REDIS_URL= redis://10.128.0.3:6379/0 --env GOOGLE_APPLICATION_CREDENTIALS=/app/cloud-uniandes-8-90b478e8abe1.json [gcr.io/cloud-uniandes-8/celery:amd64-latest](http://gcr.io/cloud-uniandes-8/celery:amd64-latest) sh -c "python /usr/local/bin/wait_for_db.py && celery -A celery_worker.celery worker --loglevel=info"
