@@ -14,3 +14,4 @@
 ## Tercera Entrega - Despliegue en Nube (Auto-Scaling)
 * [Documento Arquitectura y Consideraciones de la Aplicación](Arquitectura-y-consideraciones-2)
 * [Instrucciones para la ejecución de la aplicación Auto scaling  & Load Balancer](Instrucciones-para-la-ejecución-de-la-aplicación-Auto-scaling-&-Load-Balancer)
+* [Politicas de Auto-scaling y balanceador de carga](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/e699933a39c909c7a8b2c319efac87606c7518e9/Resultados%20Testing/ResultadosTestingWeek5/Pol%C3%ADticas%20de%20Autoscaling%20y%20Balanceador%20de%20Carga.pdf)
