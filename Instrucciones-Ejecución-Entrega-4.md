@@ -1,1 +1,5 @@
 # Instrucciones Ejecución Entrega 4
+
+Debido a que el ultimo despliegue de la aplicación está conformado por un grupo de instancias de Web Server (con políticas de Autoscaling), un grupo de instancias del Worker (con políticas de Autoscaling), Cloud SQL Service, Cloud File Storage Service y Cloud Pub/Sub Service no se requiere del ingreso manual de comandos para levantar las instancias o ejecutar la aplicación.
+
+Considerando la estrategia de ahorro de créditos, podría suceder que las políticas de Autoscaling sean desactivadas para los Instance Gruops Web Server y Worker y que el número de instancias sea definido como cero con el propósito de evitar gastos innecesarios. Cuando se requiera activar nuevamente el sistema se deben revertir los cambios realizados a cada grupo de instancias, es decir, activar nuevamente las politicas de autoscaling y definir el número mínimo de instancias igual a 1. Una vez se guarden dichos cambios la aplicación deberá funcionar sin requerir ninguna intervención adicional.  
