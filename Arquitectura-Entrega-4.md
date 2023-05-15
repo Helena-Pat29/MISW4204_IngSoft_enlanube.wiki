@@ -2,7 +2,8 @@ A continuación, se muestra el diagrama de arquitectura cloud implementado en la
 
 Diagrama de arquitectura:
 
-![image](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/assets/111322573/014bdd7f-2ebd-4710-a668-2ffdc9c68226)
+![image](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/assets/111322573/0f982fd5-e891-42f3-8bef-af1f145dcf08)
+
 
 
 
