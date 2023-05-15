@@ -21,5 +21,5 @@
 * [Documento Arquitectura y Consideraciones de la Aplicación]()
 * [Instrucciones para la ejecución de la aplicación Auto scaling  & Load Balancer]()
 * [Politicas de Auto-scaling y balanceador de carga]()
-* [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones])
+* [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones]()
 * [Video sustentanción]()
