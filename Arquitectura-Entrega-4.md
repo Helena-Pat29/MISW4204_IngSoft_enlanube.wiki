@@ -12,4 +12,4 @@ Diagrama de arquitectura:
 disponibilidad de GCP.
 * Se implementó un Load Balancer con el fin de redirigir la carga a cada una de las instancias creada por el MIG.
 * Haciendo uso de los grupos de instancias administrados (MIG) se realizó el auto-scaling del Worker, el Worker escalará hasta un máximo de 3 instancias cuando las instancias excedan el 60% del uso de la CPU.
-* Implementación del Servicio de Mensajes Cloud Pub/Sub a través del cual los servidores web y los procesos workers se comunican.
+* Implementación del Servicio de Mensajes Cloud Pub/Sub a través del cual los servidores web y los procesos workers se comunican. Para este componente se realizó la implementación usando pull, por lo cual el worker no se debió configurar un load balancer para el worker.
