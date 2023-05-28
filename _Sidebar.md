@@ -23,7 +23,7 @@
 * [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/fbff861ad6a72279f47b2df8943dd59f0efd9c25/Resultados%20Testing/ResultadosTestingWeek6/An%C3%A1lisis%20de%20capacidad_ejecuci%C3%B3n%20de%20las%20pruebas%20de%20estr%C3%A9s%2C%20an%C3%A1lisis%20de%20resultados%20y%20conclusiones_Semana6.pdf)
 * [Video sustentanción](Video-sustentación-semana-6)
 ## Quinta Entrega - Despliegue Modelo PaaS 
-* [Documento Arquitectura y Consideraciones de la Aplicación]()
+* [Documento Arquitectura y Consideraciones de la Aplicación](Arquitectura-Entrega-5)
 * [Instrucciones para la ejecución de la aplicación ]()
 * [Ejecución Pruebas de Estrés, análisis de resultados y conclusiones](https://github.com/Helena-Pat29/MISW4204_IngSoft_enlanube/blob/4a2368cdb6865c4933072803b2fb4b7e6520aeba/An%C3%A1lisis%20de%20capacidad_ejecuci%C3%B3n%20de%20las%20pruebas%20de%20estr%C3%A9s%2C%20an%C3%A1lisis%20de%20resultados%20y%20conclusiones_Semana8.pdf)
 * [Video sustentanción](Video-sustentación-semana-8)
