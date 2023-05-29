@@ -6,4 +6,7 @@ Diagrama de arquitectura:
 
 
 ## Consideraciones:
+* Para la entrega se migró la instancia encargada de exponer los endpoints para la aplicación utilizando el servicio de Cloud Run provisto por GCP, este servicio se comunica con la base de datos que se usó para las entregas anteriores y se encuentra alojada en Cloud SQL.
+* Se mantiene la comunicación con el Pub/Sub para la publicación de mensajes desde el servicio.
+* Se creó una función haciendo uso de la herramienta Cloud Functions, esta función se dispara cada vez que hay un mensaje nuevo en el Pub/Sub y realiza las funcionalidades de comprimir los archivos y actualizar la base de datos para cambiar el estado de los mismos.
 * La configuración predeterminada de Cloud Run puede manejar satisfactoriamente 80 peticiones concurrentes. Valores mayores de peticiones concurrentes presentaran fallas en la respuesta a las peticiones.
