@@ -6,3 +6,4 @@ Diagrama de arquitectura:
 
 
 ## Consideraciones:
+* La configuración predeterminada de Cloud Run puede manejar satisfactoriamente 80 peticiones concurrentes. Valores mayores de peticiones concurrentes presentaran fallas en la respuesta a las peticiones.
